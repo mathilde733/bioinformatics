@@ -1,6 +1,7 @@
 # Suppressor Mutations in the *S. cerevisiae* MAPK Pathway
 
 This project **investigates the genetic basis of filamentous growth in yeast** (*Saccharomyces cerevisiae*). It focuses on identifying suppressor mutations that bypass signaling blocks in the fMAPK pathway, a conserved cascade responsible for the transition from unicellular to pseudohyphal growth.
+> Note: Please be aware that not all scripts referenced in the documentation are currently downloaded/hosted in this repository
 
 *Academic Context:* 
 - Authors: Aymeric Schmid, Florence Kurz, Ranjan Adhikari, Etienne Diethelm, Mathilde Jacquey.
